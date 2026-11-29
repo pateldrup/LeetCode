@@ -165,6 +165,7 @@
 | [0263-ugly-number](https://github.com/pateldrup/LeetCode/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/pateldrup/LeetCode/tree/master/0292-nim-game) |
 | [0367-valid-perfect-square](https://github.com/pateldrup/LeetCode/tree/master/0367-valid-perfect-square) |
+| [0441-arranging-coins](https://github.com/pateldrup/LeetCode/tree/master/0441-arranging-coins) |
 | [0492-construct-the-rectangle](https://github.com/pateldrup/LeetCode/tree/master/0492-construct-the-rectangle) |
 | [0908-smallest-range-i](https://github.com/pateldrup/LeetCode/tree/master/0908-smallest-range-i) |
 | [1025-divisor-game](https://github.com/pateldrup/LeetCode/tree/master/1025-divisor-game) |
@@ -413,6 +414,7 @@
 |  |
 | ------- |
 | [0367-valid-perfect-square](https://github.com/pateldrup/LeetCode/tree/master/0367-valid-perfect-square) |
+| [0441-arranging-coins](https://github.com/pateldrup/LeetCode/tree/master/0441-arranging-coins) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
