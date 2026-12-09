@@ -410,6 +410,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/pateldrup/LeetCode/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/pateldrup/LeetCode/tree/master/0100-same-tree) |
 | [0226-invert-binary-tree](https://github.com/pateldrup/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/pateldrup/LeetCode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
@@ -425,6 +426,7 @@
 ## Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/pateldrup/LeetCode/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/pateldrup/LeetCode/tree/master/0100-same-tree) |
 | [0226-invert-binary-tree](https://github.com/pateldrup/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/pateldrup/LeetCode/tree/master/0700-search-in-a-binary-search-tree) |
@@ -436,6 +438,7 @@
 ## Binary Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/pateldrup/LeetCode/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/pateldrup/LeetCode/tree/master/0100-same-tree) |
 | [0226-invert-binary-tree](https://github.com/pateldrup/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/pateldrup/LeetCode/tree/master/0700-search-in-a-binary-search-tree) |
@@ -490,5 +493,6 @@
 ## Binary Search Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/pateldrup/LeetCode/tree/master/0098-validate-binary-search-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/pateldrup/LeetCode/tree/master/0700-search-in-a-binary-search-tree) |
 <!---LeetCode Topics End-->
