@@ -443,6 +443,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/pateldrup/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/pateldrup/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/pateldrup/LeetCode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [1971-find-if-path-exists-in-graph](https://github.com/pateldrup/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Search
 |  |
 | ------- |
@@ -470,6 +471,7 @@
 | [0100-same-tree](https://github.com/pateldrup/LeetCode/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/pateldrup/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/pateldrup/LeetCode/tree/master/0226-invert-binary-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/pateldrup/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
 | ------- |
@@ -538,4 +540,12 @@
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/pateldrup/LeetCode/tree/master/0155-min-stack) |
+## Union-Find
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/pateldrup/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
+## Graph Theory
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/pateldrup/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
